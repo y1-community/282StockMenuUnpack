@@ -1,0 +1,35 @@
+# Exclude original and built APKs
+*.apk
+*.idsig
+
+# Exclude decompiled output directories
+jadx_output/
+build/
+dist/
+
+# Exclude documentation files (can be regenerated)
+*.md
+
+# Exclude keys and certificates
+*.pk8
+*.pem
+*.keystore
+
+# Exclude build scripts at root
+build_custom.sh
+install_y1.sh
+rebuild_and_install.sh
+switch-to-stock.sh
+switch-to-rockbox.sh
+switch-to-stock copy.sh
+
+# MacOS files
+.DS_Store
+
+# IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
